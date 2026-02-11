@@ -1,0 +1,57 @@
+{
+  "agent_name": "API Assistant Agent",
+  "agent_id": "698c6cc2b8b6ba3689133dff",
+  "agent_purpose": "Helps developers by generating request bodies from descriptions, parsing and converting cURL commands, explaining HTTP status codes and errors, suggesting authentication configurations, and providing API troubleshooting guidance",
+  "description": "Convert this cURL to a fetch request: curl -X POST https://api.example.com/users -H 'Content-Type: application/json' -d '{\"name\":\"John\"}'",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "suggestion": "string",
+        "generated_content": "string",
+        "explanation": "string",
+        "status": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Provided guidance on creating a JSON request body for an API.",
+      "data": {
+        "suggestion": "Use JSON to format your API request.",
+        "generated_content": "{\n  \"username\": \"exampleUser\",\n  \"email\": \"user@example.com\",\n  \"isActive\": true,\n  \"roles\": [\"admin\", \"user\"]\n}",
+        "explanation": "This JSON structure includes fields for username, email, isActive status, and an array of roles. This follows common API conventions and uses appropriate data types: string for text fields, boolean for true/false values, and arrays for multiple entries.",
+        "status": "ready"
+      }
+    },
+    "metadata": {
+      "agent_name": "API Assistant Agent",
+      "timestamp": "2023-10-06T12:00:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Provided guidance on creating a JSON request body for an API.",
+      "data": {
+        "suggestion": "Use JSON to format your API request.",
+        "generated_content": "{\n  \"username\": \"exampleUser\",\n  \"email\": \"user@example.com\",\n  \"isActive\": true,\n  \"roles\": [\"admin\", \"user\"]\n}",
+        "explanation": "This JSON structure includes fields for username, email, isActive status, and an array of roles. This follows common API conventions and uses appropriate data types: string for text fields, boolean for true/false values, and arrays for multiple entries.",
+        "status": "ready"
+      }
+    },
+    "metadata": {
+      "agent_name": "API Assistant Agent",
+      "timestamp": "2023-10-06T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T11:50:19.578713",
+  "test_message_used": "Hello, provide a sample response"
+}

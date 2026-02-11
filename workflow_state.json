@@ -1,0 +1,25 @@
+{
+  "workflow": {
+    "name": "API Testing & Development Workspace",
+    "description": "Single-agent workflow for assisting developers with API development, testing, and troubleshooting",
+    "pattern": "single_agent"
+  },
+  "agents": [
+    {
+      "name": "API Assistant Agent",
+      "agent_id": "698c6cc2b8b6ba3689133dff",
+      "type": "api_assistant",
+      "description": "Helps developers by generating request bodies from descriptions, parsing and converting cURL commands, explaining HTTP status codes and errors, suggesting authentication configurations, and providing API troubleshooting guidance",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 1,
+      "features": ["text_response", "json_generation", "api_guidance"],
+      "trigger": "AI Help button in Request Builder"
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "created_at": "2026-02-11T00:00:00Z",
+  "updated_at": "2026-02-11T00:00:00Z"
+}
